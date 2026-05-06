@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p align="left">
+<p align="right">
   <img src="https://api.boot.dev/v1/users/public/e2153abb-5823-4408-af1c-451ae52dba40/thumbnail" >
 </p>
