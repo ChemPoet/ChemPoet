@@ -19,3 +19,7 @@ Here are some ideas to get you started:
 <p align="right">
   <img src="https://api.boot.dev/v1/users/public/e2153abb-5823-4408-af1c-451ae52dba40/thumbnail" >
 </p>
+<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+<p align="left"><div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="wynandjlouw" data-version="v1"><a class="badge-base__link LI-simple-link" href="https://za.linkedin.com/in/wynandjlouw?trk=profile-badge">Wynand Louw</a></div>
+</p>
+              
